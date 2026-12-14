@@ -1,0 +1,11 @@
+{
+  "name": "2АБАТр",
+  "short_name": "2АБАТр",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111614",
+  "theme_color": "#111614",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"}
+  ]
+}
